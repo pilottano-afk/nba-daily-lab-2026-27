@@ -1,9 +1,9 @@
 {
-  "started_at": "2026-11-23T16:59:27.569613+00:00",
+  "started_at": "2026-11-29T11:55:43.969918+00:00",
   "status": "ok",
   "source": "SportsDataverse",
   "promoted": true,
-  "source_revision": "e2800fea5ca7855026bb90a2ce62b12112b88785",
+  "source_revision": "0befa638025c24efa4750cff498d111eac667c02",
   "available_2027_files": [
     "lineups_advanced_2027.parquet",
     "lineups_base_2027.parquet",
@@ -44,24 +44,24 @@
   ],
   "tables": {
     "players_base": {
-      "rows": 474,
-      "sha256": "40086f1c2631575a6959f007b45fd33891b1a3402be2fe0ff589654d2f7483c4",
-      "source_url": "https://raw.githubusercontent.com/sportsdataverse/hoopR-nba-stats-data/e2800fea5ca7855026bb90a2ce62b12112b88785/nba_stats/leaguedash/parquet/players_base_2027.parquet"
+      "rows": 484,
+      "sha256": "5c6709549f119f14d34338be8e59969a249ed8f83858de86a74e5e271ffc1d5b",
+      "source_url": "https://raw.githubusercontent.com/sportsdataverse/hoopR-nba-stats-data/0befa638025c24efa4750cff498d111eac667c02/nba_stats/leaguedash/parquet/players_base_2027.parquet"
     },
     "players_advanced": {
-      "rows": 474,
-      "sha256": "6154415cde3fac4d018be43c2d9aa7c85ead61efb9f48c8dd399b8b7c5d4129b",
-      "source_url": "https://raw.githubusercontent.com/sportsdataverse/hoopR-nba-stats-data/e2800fea5ca7855026bb90a2ce62b12112b88785/nba_stats/leaguedash/parquet/players_advanced_2027.parquet"
+      "rows": 484,
+      "sha256": "fbf0ad03c7e1351316cb77908a33c5453c98f02655755dcb9055658f5c2cd141",
+      "source_url": "https://raw.githubusercontent.com/sportsdataverse/hoopR-nba-stats-data/0befa638025c24efa4750cff498d111eac667c02/nba_stats/leaguedash/parquet/players_advanced_2027.parquet"
     },
     "teams_base": {
       "rows": 30,
-      "sha256": "db9cc874f21edee30d838592796d3466798a50d719d48f6aa36c1d695eaa38fe",
-      "source_url": "https://raw.githubusercontent.com/sportsdataverse/hoopR-nba-stats-data/e2800fea5ca7855026bb90a2ce62b12112b88785/nba_stats/leaguedash/parquet/teams_base_2027.parquet"
+      "sha256": "c1ba225eabfeb5a6f08d14e40f2c0eaab977e03ff231e5a5d100ec52b040d919",
+      "source_url": "https://raw.githubusercontent.com/sportsdataverse/hoopR-nba-stats-data/0befa638025c24efa4750cff498d111eac667c02/nba_stats/leaguedash/parquet/teams_base_2027.parquet"
     },
     "teams_advanced": {
       "rows": 30,
-      "sha256": "e150ae01a98101ad59537053d5354d8181125a497e9145cf55490b5435d63543",
-      "source_url": "https://raw.githubusercontent.com/sportsdataverse/hoopR-nba-stats-data/e2800fea5ca7855026bb90a2ce62b12112b88785/nba_stats/leaguedash/parquet/teams_advanced_2027.parquet"
+      "sha256": "39bcad1a0ee13bfbca89dfa185724ef98cf4c8fbb37a69c32f13e153beb238aa",
+      "source_url": "https://raw.githubusercontent.com/sportsdataverse/hoopR-nba-stats-data/0befa638025c24efa4750cff498d111eac667c02/nba_stats/leaguedash/parquet/teams_advanced_2027.parquet"
     }
   }
 }
